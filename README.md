@@ -5,7 +5,7 @@
 
 - 🌱 I’m learning **about Software Engineering and AI**
 
-- 📄 Know about my experiences [www.linkedin.com/in/theo-faupin](www.linkedin.com/in/theo-faupin)
+- 📄 Know about my experiences [Linkedin](www.linkedin.com/in/theo-faupin)
 
 
 <h3 align="left">Languages and Tools:</h3>
